@@ -16,14 +16,14 @@ This application allows users, namely Brittany, to build itineraries for their t
 
     - [ ] National Park Section
         - [ ] National Park that was chosen
-        - [ ] A _Details_ `<button>`
-            - [ ] `.onClick`: Displays `<dialog>` box w 'more info'
+        - [ ] A _Details_ `.button`
+            - [ ] `.onClick`: Displays `.dialog-box` w 'more info'
         - [ ] 5 Day Forecast for location
 
     - [ ] Bizarrie Section
         - [ ] Bizarrie that was chosen
-        - [ ] A _Details_ `<button>`
-            - [ ] `.onClick`: Displays `<dialog>` box w 'more info'
+        - [ ] A _Details_ `.button`
+            - [ ] `.onClick`: Displays `.dialog-box` w 'more info'
 
     - [ ] Eatery Section
          - [ ] Eatery that was chosen
@@ -33,8 +33,8 @@ This application allows users, namely Brittany, to build itineraries for their t
     - [ ] _Save Itinerary_ `.button--disabled` 
         - [ ] `disabled` by default
         - [ ] Enabled `if(park && bizarrie && eatery === chosen)`
-        - [ ] `onClick` => User's choices are saved to local json-server API as an `itineraryObject`
+        - [ ] `onClick` => User's choices are `saved` to local `json-server` API as an `itineraryObject`
 
-- [ ] An aside bar (right) displaying saved itineraries.
+- [ ] An `.aside` bar `.container--right` showing all _Saved Itineraries_.
 
 
