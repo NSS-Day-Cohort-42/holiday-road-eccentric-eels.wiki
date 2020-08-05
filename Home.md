@@ -30,7 +30,7 @@ This application allows users, namely Brittany, to build itineraries for their t
          - [ ] A _Details_ `<button>`
              - [ ] `.onClick`: Displays `<dialog>` box w 'more info'
 
-    - [ ] Save Itinerary `<button>` 
+    - [ ] _Save Itinerary_ `<button>` 
           - [ ] Default state: `disabled`.
           - [ ] Conditional state: `enabled`; `if(park && bizarrie && eatery === chosen)`.
           - [ ] `onClick` => User's choices are saved to local json-server API as an `itineraryObject`
