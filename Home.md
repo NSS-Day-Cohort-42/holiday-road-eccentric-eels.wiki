@@ -6,20 +6,12 @@ _Sponsored by The National Parks Service_
 This application allows users, namely Brittany, to build itineraries for their trips to National Parks.
 
 **Feature Requirements**
-<details>
-- [ ] <summary> Three dropdown menus </summary>
-- [ ] <p> National Park </p>
-- [ ] <p> Bizarrie </p>
-- [ ] <p> Eatery </p>
-</details>
-<summary> /- [ ] Itinerary Preview Container </summary>
-<summary> </summary>
-<summary> </summary>
 
 - [ ] Three dropdown menus
     - [ ] National Park
     - [ ] Bizarrie
     - [ ] Eatery
+
 - [ ] Itinerary Preview Container
     - [ ] National Park Section
         - [ ] National Park that was chosen
@@ -38,6 +30,7 @@ This application allows users, namely Brittany, to build itineraries for their t
           - [ ] `disabled`: Default state.
           - [ ] `enabled`: Conditional state; if(park && bizarrie && eatery === chosen)
           - [ ] `onClick` => User's choices are saved to local json-server API as an `itineraryObject`
-- [ ] An aside bar (right) displaying the saved itineraries.
+
+- [ ] An aside bar (right) displaying saved itineraries.
 
 
