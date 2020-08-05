@@ -7,10 +7,10 @@ This application allows users, namely Brittany, to build itineraries for their t
 
 **Feature Requirements**
 <details>
-<summary> - [ ] Three dropdown menus </summary>
-<p> - [ ] National Park </p>
-<p> - [ ] Bizarrie </p>
-<p> - [ ] Eatery </p>
+- [ ] <summary> Three dropdown menus </summary>
+- [ ] <p> National Park </p>
+- [ ] <p> Bizarrie </p>
+- [ ] <p> Eatery </p>
 </details>
 <summary> /- [ ] Itinerary Preview Container </summary>
 <summary> </summary>
