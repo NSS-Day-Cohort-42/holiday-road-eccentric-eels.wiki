@@ -1,8 +1,9 @@
-### Eccentric Eels present...
+#### Eccentric Eels present...
 # Holiday Road
-_Sponsored by The National Parks Service & Brittany_
+_Sponsored by The National Parks Service_
+& Brittany
 
-This application allows users, namely Brittany, to build itineraries for their trips to national parks.
+This application allows users, namely Brittany, to build itineraries for their trips to National Parks.
 
 **Feature Requirements**
 
